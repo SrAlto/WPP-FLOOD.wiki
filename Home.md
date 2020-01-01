@@ -20,9 +20,13 @@ https://github.com/mozilla/geckodriver/releases
 ## Métodos de uso
 
 -m - Seta a mensagem que deseja enviar. Ex: -m "Hello World"
+
 -n - Seta o nome do grupo/contato que deseja realizar o flood. Ex: -n "Tiago"
+
 -q - Seta a quantidade de mensagens que sera enviada em INTEIRO. Ex: -q 10
+
 -b - Seta o Browser que sera usado (firefox/chrome). Ex: -b firefox
+
 -t - Seta o TIME da mensagem que sera enviada * o time. Ex: -t 1
 
 ## Então como deve ficar?
