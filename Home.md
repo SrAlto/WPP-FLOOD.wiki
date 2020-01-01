@@ -31,6 +31,6 @@ https://github.com/mozilla/geckodriver/releases
 
 ## Então como deve ficar?
 
-> python wpp_bomb.pyc -m "Hello World" -n "Tiago" -q 100 -b firefox -t 1
+> python wpp_bomb.py -m "Hello World" -n "Tiago" -q 100 -b firefox -t 1
 
 
